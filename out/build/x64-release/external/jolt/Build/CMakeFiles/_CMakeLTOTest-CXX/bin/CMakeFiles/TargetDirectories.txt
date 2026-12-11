@@ -1,0 +1,4 @@
+E:/Projects/VoxEngine/out/build/x64-release/external/jolt/Build/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+E:/Projects/VoxEngine/out/build/x64-release/external/jolt/Build/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+E:/Projects/VoxEngine/out/build/x64-release/external/jolt/Build/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+E:/Projects/VoxEngine/out/build/x64-release/external/jolt/Build/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir
